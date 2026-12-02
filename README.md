@@ -25,7 +25,7 @@ console.log(formatReport(report, "text"));
 - **Analysis**: Defaults: `minRuns` 5, `suspectFlipRate` 0.3, `maxRuns` 1000, `maxTestcases` 100,000.
 - **Errors**: `FlakyError` codes include `DOCTYPE_NOT_ALLOWED`, `INVALID_XML`, `INVALID_RUN`, `LIMIT_EXCEEDED`.
 
-## Why not <best-known alternative>?
+## Why not an existing alternative?
 
 Hosted analytics products require CI integration and subscriptions. This utility is offline, free, requires no runtime dependencies, and allows you to test your detection logic deterministically against your own history.
 
