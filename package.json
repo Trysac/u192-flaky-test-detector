@@ -21,6 +21,9 @@
       "import": "./dist/index.js"
     }
   },
+  "bin": {
+    "flaky-test-detector": "dist/bin.js"
+  },
   "files": [
     "dist"
   ],

@@ -13,6 +13,15 @@ const report = analyze([{ runId: "r1", commit: "c1", timestamp: "2025-01-01T00:0
 console.log(formatReport(report, "text"));
 ```
 
+## Command line
+
+Run it from a clone of this repository:
+
+```sh
+npm ci && npm run build
+node dist/bin.js --runs runs.json
+```
+
 ## API Summary
 
 ### Core Functions
